@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Hindu Festival Calendar 2026–27 — month view with Diwali, Holi, Raksha Bandhan, Navratri, Janmashtami, Ganesh Chaturthi, Dussehra and 50+ festivals. Dates per Drik Panchang (New Delhi); re-verify yearly." />
+<link rel="icon" href="data:," />
+<title>Hindu Festival Calendar 2026–27 — हिन्दू त्योहार कैलेंडर | By Mahesh Kumar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#fdf6ea; --bg2:#f7ead2; --surface:#fffaf0; --surface2:#fff3da;
+    --ink:#2e1a0e; --ink2:#6d5138; --line:#e6d3ae;
+    --maroon:#8c1d18; --maroon-ink:#7a1712;
+    --saffron:#e07b12; --saffron-deep:#c2610a; --gold:#b8860b;
+    --major-bg:#fbe3c2; --major-line:#e8a94e;
+    --chip:#fffaf0;
+    --shadow:0 10px 30px rgba(120,62,10,.14);
+    --radius:14px;
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#191008; --bg2:#211409; --surface:#261809; --surface2:#2f1e0b;
+      --ink:#f7e8cf; --ink2:#c9ab7d; --line:#4a3517;
+      --maroon:#e88a7d; --maroon-ink:#f0a294;
+      --saffron:#f59e2c; --saffron-deep:#f5a83d; --gold:#e3b94e;
+      --major-bg:#3d2708; --major-line:#8a5c14;
+      --chip:#261809;
+      --shadow:0 10px 30px rgba(0,0,0,.45);
+      color-scheme:dark;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important; animation:none!important} }
+  body{margin:0;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 340px,var(--bg) 900px);color:var(--ink);
+    font-family:"Mukta",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.55}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  button{font:inherit;cursor:pointer}
+  a{color:var(--maroon-ink)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px 64px}
+  .display{font-family:"Rozha One",serif;font-weight:400}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:34px 0 8px;text-align:center}
+  .om{width:58px;height:58px;margin:0 auto 6px;color:var(--saffron-deep)}
+  .hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:4px 0 2px;color:var(--maroon-ink)}
+  .hero .hindi{font-size:clamp(19px,3.4vw,26px);color:var(--saffron-deep);margin:0}
+  .hero p.lede{max-width:640px;margin:12px auto 0;color:var(--ink2);font-size:17px}
+  .hero .meta-line{margin-top:10px;font-size:14px;color:var(--ink2)}
+  .hero .meta-line b{color:var(--ink)}
+
+  .next-card{margin:22px auto 0;max-width:680px;background:var(--surface);border:1.5px solid var(--major-line);
+    border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 20px;display:flex;gap:16px;align-items:center;text-align:left}
+  .next-card .flame{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:var(--major-bg);
+    display:flex;align-items:center;justify-content:center;color:var(--saffron-deep)}
+  .next-card .label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--saffron-deep)}
+  .next-card .fname{font-size:22px;line-height:1.25}
+  .next-card .fdate{color:var(--ink2);font-size:15px}
+  .next-card .days{margin-left:auto;text-align:center;flex:0 0 auto}
+  .next-card .days b{display:block;font-size:30px;line-height:1;color:var(--maroon-ink);font-family:"Rozha One",serif;font-weight:400}
+  .next-card .days span{font-size:12.5px;color:var(--ink2)}
+
+  /* ---------- Spotlight ---------- */
+  .section-head{margin:40px 0 6px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .section-head h2{font-size:clamp(23px,4vw,30px);margin:0;color:var(--maroon-ink)}
+  .section-head p{margin:0;color:var(--ink2);font-size:15px}
+  .spot-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:12px;margin-top:14px}
+  .spot{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:left;
+    width:100%;color:var(--ink);transition:border-color .15s, transform .15s}
+  .spot:hover{border-color:var(--major-line)}
+  .spot .ic{width:40px;height:40px;border-radius:10px;background:var(--major-bg);color:var(--saffron-deep);
+    display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+  .spot h3{margin:0;font-size:19px;line-height:1.25}
+  .spot h3 .hi{color:var(--ink2);font-weight:600;font-size:15.5px}
+  .spot .d26{font-size:16.5px;font-weight:700;margin-top:6px}
+  .spot .d27{font-size:14px;color:var(--ink2);margin-top:2px}
+  .spot .badge{display:inline-block;margin-top:9px;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;
+    background:var(--major-bg);color:var(--maroon-ink);border:1px solid var(--major-line)}
+
+  /* ---------- Controls ---------- */
+  .controls{position:sticky;top:0;z-index:30;background:var(--bg);padding:12px 0 10px;margin-top:34px;
+    border-bottom:1px solid var(--line)}
+  .controls .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .search{flex:1 1 210px;display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);
+    border-radius:10px;padding:0 12px}
+  .search svg{flex:0 0 auto;color:var(--ink2)}
+  .search input{flex:1;border:0;background:transparent;color:var(--ink);font:inherit;min-height:2.5rem;outline:none;min-width:0}
+  .chip-btn{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;
+    padding:6px 14px;font-weight:600;font-size:14.5px;min-height:2.5rem}
+  .chip-btn[aria-pressed="true"]{background:var(--maroon);border-color:var(--maroon);color:#fff8ec}
+  @media (prefers-color-scheme: dark){ .chip-btn[aria-pressed="true"]{color:#1d0f04} }
+  .view-toggle{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .view-toggle button{border:0;background:var(--chip);color:var(--ink2);padding:6px 14px;font-weight:700;font-size:14.5px;min-height:2.5rem}
+  .view-toggle button[aria-pressed="true"]{background:var(--saffron);color:#fff}
+  select.month-jump{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;
+    padding:6px 10px;font:inherit;font-size:14.5px;font-weight:600;min-height:2.5rem}
+  .dl-btn{background:var(--maroon);color:#fff8ec;border:0;border-radius:10px;padding:8px 16px;font-weight:700;font-size:14.5px;min-height:2.5rem}
+  @media (prefers-color-scheme: dark){ .dl-btn{color:#1d0f04;background:var(--saffron)} }
+  .count-line{font-size:14px;color:var(--ink2);margin-top:8px}
+
+  /* ---------- Months ---------- */
+  .month{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:18px;box-shadow:0 2px 10px rgba(120,62,10,.05)}
+  .month-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:2px solid var(--major-line);padding-bottom:8px}
+  .month-head h3{margin:0;font-size:23px;color:var(--maroon-ink)}
+  .month-head .paksha{color:var(--ink2);font-size:14px}
+  .month-head .mcount{margin-left:auto;font-size:13.5px;font-weight:700;color:var(--saffron-deep)}
+  .cal{margin-top:12px}
+  .cal .dow,.cal .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+  .cal .dow div{text-align:center;font-size:12.5px;font-weight:800;color:var(--ink2);padding:2px 0;letter-spacing:.04em}
+  .cal .dow .sun{color:var(--maroon-ink)}
+  .cell{min-height:52px;border:1px solid var(--line);border-radius:8px;padding:4px 5px;font-size:13.5px;position:relative;background:var(--surface)}
+  .cell.empty{border-color:transparent;background:transparent}
+  .cell .dnum{font-weight:700;font-size:14px}
+  .cell.sun .dnum{color:var(--maroon-ink)}
+  .cell.today{outline:2px solid var(--saffron);outline-offset:-2px}
+  .cell.today .dnum::after{content:" • आज"}
+  .cell.has-fest{background:var(--surface2);border-color:var(--major-line)}
+  .cell button.fdot{display:block;width:100%;text-align:left;border:0;background:transparent;color:var(--ink);
+    font-size:11.5px;line-height:1.3;font-weight:700;padding:2px 1px;min-height:0;border-radius:4px}
+  .cell button.fdot::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--saffron);margin-right:4px;vertical-align:1px}
+  .cell button.fdot.major{color:var(--maroon-ink)}
+  .cell button.fdot.major::before{background:var(--maroon)}
+  .month-list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+  .month-list li{display:flex;gap:12px;align-items:flex-start;background:var(--surface2);border:1px solid var(--line);
+    border-radius:10px;padding:10px 12px;width:100%;text-align:left;color:var(--ink)}
+  button.frow{font:inherit;cursor:pointer}
+  button.frow:hover{border-color:var(--major-line)}
+  .datebox{flex:0 0 52px;text-align:center;background:var(--surface);border:1px solid var(--major-line);border-radius:8px;padding:4px 0}
+  .datebox b{display:block;font-size:20px;line-height:1.1;font-family:"Rozha One",serif;font-weight:400;color:var(--maroon-ink)}
+  .datebox span{font-size:11.5px;color:var(--ink2);font-weight:700}
+  .frow-main{flex:1;min-width:0}
+  .frow-main .fname2{font-weight:800;font-size:16.5px;line-height:1.3}
+  .frow-main .fname2 .hi{color:var(--ink2);font-weight:600}
+  .frow-main .fmeta{font-size:13.5px;color:var(--ink2)}
+  .tag{flex:0 0 auto;font-size:11.5px;font-weight:800;padding:3px 8px;border-radius:999px;background:var(--major-bg);
+    color:var(--maroon-ink);border:1px solid var(--major-line);margin-top:2px}
+  .tag.vrat{background:transparent;color:var(--ink2);border-color:var(--line)}
+  body.view-list .cal{display:none}
+  body.view-cal .month-list{display:none}
+  .no-results{display:none;text-align:center;padding:34px 16px;color:var(--ink2)}
+  .no-results.show{display:block}
+
+  /* ---------- Diwali / seasons ---------- */
+  .season{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:18px}
+  .season h3{margin:0 0 4px;font-size:21px;color:var(--maroon-ink)}
+  .season p{margin:0 0 12px;color:var(--ink2);font-size:15px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .step{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--surface2)}
+  .step .n{font-size:12px;font-weight:800;color:var(--saffron-deep);letter-spacing:.05em}
+  .step b{display:block;font-size:16.5px;margin:2px 0}
+  .step span{font-size:13.5px;color:var(--ink2)}
+  .step.main{border-color:var(--major-line);background:var(--major-bg)}
+  table.look{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+  table.look th,table.look td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  table.look th{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink2)}
+  table.look td.d{font-weight:700;white-space:nowrap}
+
+  /* ---------- Note / footer ---------- */
+  .verify-note{margin-top:34px;border:1.5px dashed var(--saffron-deep);border-radius:var(--radius);
+    background:var(--surface2);padding:16px 18px}
+  .verify-note h2{margin:0 0 6px;font-size:19px;color:var(--maroon-ink)}
+  .verify-note p{margin:0 0 8px;font-size:15px}
+  .verify-note p:last-child{margin-bottom:0}
+  footer{margin-top:26px;font-size:14px;color:var(--ink2)}
+  footer ul{margin:6px 0;padding-left:18px}
+  footer li{margin:3px 0}
+
+  /* ---------- Modal ---------- */
+  .scrim{position:fixed;inset:0;background:rgba(20,8,2,.55);display:none;z-index:60}
+  .scrim.open{display:block}
+  .sheet{position:fixed;left:50%;bottom:0;transform:translate(-50%,105%);width:min(560px,100%);max-height:86vh;overflow:auto;
+    background:var(--surface);border-radius:18px 18px 0 0;z-index:61;padding:22px 22px 30px;transition:transform .25s ease;
+    box-shadow:0 -12px 40px rgba(0,0,0,.3)}
+  .sheet.open{transform:translate(-50%,0)}
+  @media (min-width:640px){ .sheet{bottom:auto;top:50%;transform:translate(-50%,-46%);border-radius:18px;opacity:0;pointer-events:none}
+    .sheet.open{transform:translate(-50%,-50%);opacity:1;pointer-events:auto} }
+  .sheet .close{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);
+    background:var(--surface2);color:var(--ink);font-size:19px;line-height:1}
+  .sheet h3{margin:0 44px 0 0;font-size:26px;line-height:1.25;color:var(--maroon-ink)}
+  .sheet .hi-name{color:var(--ink2);font-size:17px;margin-top:2px}
+  .sheet .when{font-weight:800;font-size:17px;margin-top:12px}
+  .sheet .tithi{color:var(--ink2);font-size:14.5px}
+  .sheet .about{margin-top:10px;font-size:15.5px}
+  .sheet .sheet-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+  .sheet .sheet-actions button{border-radius:10px;padding:9px 15px;font-weight:700;font-size:14.5px;border:1px solid var(--line);
+    background:var(--surface2);color:var(--ink)}
+  .sheet .sheet-actions .primary{background:var(--maroon);border-color:var(--maroon);color:#fff8ec)}
+  @media (prefers-color-scheme: dark){ .sheet .sheet-actions .primary{color:#1d0f04;background:var(--saffron);border-color:var(--saffron)} }
+  @media (max-width:560px){
+    .cell{min-height:44px;padding:3px 4px}
+    .cell button.fdot{font-size:10px}
+    .next-card{flex-wrap:wrap}
+    .next-card .days{margin-left:0}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <svg class="om" viewBox="0 0 100 100" aria-hidden="true"><text x="50" y="74" text-anchor="middle" font-size="72" fill="currentColor" font-family="Rozha One,serif">ॐ</text></svg>
+    <h1 class="display">Hindu Festival Calendar</h1>
+    <p class="hindi display">हिन्दू त्योहार कैलेंडर · 2026–27</p>
+    <p class="lede">Saal bhar ke bade tyohar — <b>Diwali, Holi, Raksha Bandhan, Navratri, Janmashtami, Ganesh Chaturthi, Dussehra</b> — mahine ke calendar view me, Hindi + English naam ke saath. Har date ke saath din (weekday) aur tithi bhi di gayi hai.</p>
+    <p class="meta-line">Dates: <b>Drik Panchang, New Delhi</b> ke hisaab se · <b>January 2026 – March 2027</b> · 56 tyohar aur vrat</p>
+
+    <div class="next-card" id="nextCard" aria-live="polite">
+      <div class="flame" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2c1 3.5-2.5 5-2.5 8a2.5 2.5 0 0 0 5 0c0-1-.5-1.8-1-2.5 2 1.2 3.5 3.2 3.5 5.5a5 5 0 1 1-10 0c0-4 4-6 5-11z" fill="currentColor"/></svg>
+      </div>
+      <div>
+        <div class="label">Agla tyohar · Next festival</div>
+        <div class="fname display" id="nextName">—</div>
+        <div class="fdate" id="nextDate">—</div>
+      </div>
+      <div class="days"><b id="nextDays">–</b><span id="nextDaysLabel">din baki</span></div>
+    </div>
+  </header>
+
+  <!-- ================= SPOTLIGHT ================= -->
+  <div class="section-head">
+    <h2 class="display">7 Sabse Bade Tyohar</h2>
+    <p>2026 ki date badi, 2027 ki date neeche — card dabao, poori detail khulegi.</p>
+  </div>
+  <div class="spot-grid" id="spotGrid"></div>
+
+  <!-- ================= CONTROLS ================= -->
+  <div class="controls" id="controls">
+    <div class="row">
+      <label class="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.8-3.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="searchInput" placeholder="Tyohar khojo — Diwali, दीवाली, Ekadashi…" aria-label="Tyohar khojo" />
+      </label>
+      <button class="chip-btn" data-filter="all" aria-pressed="true">Sab</button>
+      <button class="chip-btn" data-filter="major" aria-pressed="false">Sirf bade tyohar</button>
+      <button class="chip-btn" data-filter="vrat" aria-pressed="false">Vrat · Purnima</button>
+      <div class="view-toggle" role="group" aria-label="View badlo">
+        <button id="viewCal" aria-pressed="true">Calendar</button>
+        <button id="viewList" aria-pressed="false">List</button>
+      </div>
+      <select class="month-jump" id="monthJump" aria-label="Mahine par jao"></select>
+      <button class="dl-btn" id="dlAll">⬇ Sab dates (.ics) — phone calendar me add karo</button>
+    </div>
+    <div class="count-line" id="countLine"></div>
+  </div>
+
+  <!-- ================= MONTHS ================= -->
+  <main id="months"></main>
+  <div class="no-results" id="noResults">
+    <p class="display" style="font-size:21px;color:var(--maroon-ink)">Kuch nahi mila</p>
+    <p>Is naam ka tyohar is calendar me nahi hai. Spelling badal kar ya “Sab” filter laga kar phir dekho.</p>
+  </div>
+
+  <!-- ================= DIWALI WEEK ================= -->
+  <div class="section-head">
+    <h2 class="display">Diwali ke 5 Din</h2>
+    <p>Dhanteras se Bhai Dooj tak — dono saal ki dates.</p>
+  </div>
+  <section class="season" aria-label="Diwali ke paanch din">
+    <h3 class="display">2026 — Diwali Week</h3>
+    <p>Is saal ek khaas baat: <b>Narak Chaturdashi (Chhoti Diwali) aur Diwali ek hi din — 8 November</b> ko hai (New Delhi panchang), isliye Govardhan Puja 10 November ko hai, 9 ko nahi.</p>
+    <div class="steps">
+      <div class="step"><span class="n">DIN 1 · SHUKRAVAR</span><b>Dhanteras</b><span>6 Nov 2026 · धनतेरस</span></div>
+      <div class="step main"><span class="n">DIN 2–3 · RAVIVAR</span><b>Chhoti Diwali + Diwali</b><span>8 Nov 2026 · Lakshmi Puja shaam ko</span></div>
+      <div class="step"><span class="n">DIN 4 · MANGALVAR</span><b>Govardhan Puja</b><span>10 Nov 2026 · गोवर्धन पूजा</span></div>
+      <div class="step"><span class="n">DIN 5 · BUDHVAR</span><b>Bhai Dooj</b><span>11 Nov 2026 · भाई दूज</span></div>
+    </div>
+    <h3 class="display" style="margin-top:20px">2027 — Diwali Week</h3>
+    <div class="steps">
+      <div class="step"><span class="n">DIN 1 · BUDHVAR</span><b>Dhanteras</b><span>27 Oct 2027</span></div>
+      <div class="step"><span class="n">DIN 2 · GURUVAR</span><b>Chhoti Diwali</b><span>28 Oct 2027</span></div>
+      <div class="step main"><span class="n">DIN 3 · SHUKRAVAR</span><b>Diwali</b><span>29 Oct 2027 · Lakshmi Puja</span></div>
+      <div class="step"><span class="n">DIN 4 · SHANIVAR</span><b>Govardhan Puja</b><span>30 Oct 2027</span></div>
+      <div class="step"><span class="n">DIN 5 · RAVIVAR</span><b>Bhai Dooj</b><span>31 Oct 2027</span></div>
+    </div>
+  </section>
+
+  <!-- ================= 2027 LOOKAHEAD ================= -->
+  <div class="section-head">
+    <h2 class="display">2027 ke Bade Tyohar — Ek Nazar</h2>
+    <p>April 2027 ke baad ke bade tyohar, planning ke liye.</p>
+  </div>
+  <section class="season" aria-label="2027 lookahead">
+    <table class="look">
+      <thead><tr><th>Tyohar</th><th>2027 Date</th><th>Din</th></tr></thead>
+      <tbody id="lookBody"></tbody>
+    </table>
+  </section>
+
+  <!-- ================= VERIFY NOTE ================= -->
+  <section class="verify-note" aria-label="Dates verify karne ki salah">
+    <h2 class="display">⚠ Dates har saal verify karo</h2>
+    <p><b>Hindu tyohar chand (lunar tithi) se bante hain, isliye har saal Gregorian date badal jati hai.</b> Is page ki dates <b>Drik Panchang (New Delhi)</b> ke hisaab se <b>November 2026 me check</b> ki gayi hain — ye 2026–27 ke liye hain. Agle saal ke liye inhi dates ko mat uthao; naya panchang dekho.</p>
+    <p>Sheher badalne se date <b>1 din aage-peeche</b> ho sakti hai — sunrise, moonrise aur tithi ka samay har jagah alag hota hai. Vrat ya puja se pehle apne sheher ka panchang ya mandir se muhurat confirm kar lo. Kuch tyohar (jaise Ram Navami, Janmashtami) Smarta aur Vaishnava/ISKCON calendar me 1 din alag bhi pad sakte hain.</p>
+  </section>
+
+  <footer>
+    <p><b>Sources (November 2026 me check kiye gaye):</b></p>
+    <ul>
+      <li><a href="https://vedicvani.org/blog/hindu-festival-calendar-2026/" target="_blank" rel="noopener">Hindu Festival Calendar 2026 — VedicVani (Drik Panchang based)</a></li>
+      <li><a href="https://vedicvani.org/blog/hindu-festival-calendar-2027/" target="_blank" rel="noopener">Hindu Festival Calendar 2027 — VedicVani (Drik Panchang, New Delhi)</a></li>
+      <li><a href="http://www.drikpanchang.com/calendars/hindu/hinducalendar.html" target="_blank" rel="noopener">Drik Panchang — Hindu Calendar</a></li>
+    </ul>
+    <p>Ye calendar sirf planning ke liye hai — dharmik nirnay ke liye apna sthaniya panchang hi antim mano.</p>
+  </footer>
+</div>
+
+<!-- ================= DETAIL SHEET ================= -->
+<div class="scrim" id="scrim"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetName" hidden>
+  <button class="close" id="sheetClose" aria-label="Band karo">✕</button>
+  <h3 class="display" id="sheetName">—</h3>
+  <div class="hi-name" id="sheetHi"></div>
+  <div class="when" id="sheetWhen"></div>
+  <div class="tithi" id="sheetTithi"></div>
+  <p class="about" id="sheetAbout"></p>
+  <div class="sheet-actions">
+    <button class="primary" id="sheetIcs">⬇ Is tyohar ko calendar me add karo (.ics)</button>
+    <button id="sheetClose2">Band karo</button>
+  </div>
+</section>
+
+<script>
+/* =============== DATA — Drik Panchang (New Delhi), checked Nov 2026 ===============
+   type: "major" = bada tyohar | "fest" = tyohar | "vrat" = vrat/purnima/ekadashi */
+var FESTIVALS = [
+  /* ---- 2026 ---- */
+  {d:"2026-01-03", en:"Paush Purnima", hi:"पौष पूर्णिमा", type:"vrat", tithi:"Paush Shukla Purnima", about:"Saal ki pehli Purnima — snan, daan aur Satyanarayan katha ka din."},
+  {d:"2026-01-13", en:"Lohri", hi:"लोहड़ी", type:"fest", tithi:"Makar Sankranti ki purva sandhya", about:"Punjab ka fasal tyohar — aag ke chaaron ore revdi, moongphali aur lok geet."},
+  {d:"2026-01-14", en:"Makar Sankranti · Pongal", hi:"मकर संक्रांति · पोंगल", type:"major", tithi:"Surya ka Makar rashi me pravesh", about:"Surya Uttarayan hota hai — til-gud, khichdi aur patang ka tyohar. Dakshin me yahi din Pongal hai."},
+  {d:"2026-01-23", en:"Vasant Panchami", hi:"वसंत पंचमी · सरस्वती पूजा", type:"fest", tithi:"Magha Shukla Panchami", about:"Maa Saraswati ka din — vidya, sangeet aur peele rang ka tyohar; basant ritu ki shuruaat."},
+  {d:"2026-02-01", en:"Magha Purnima", hi:"माघ पूर्णिमा", type:"vrat", tithi:"Magha Shukla Purnima", about:"Magha snan ka antim aur sabse pavitra din — sangam snan aur daan ka vishesh mahatva."},
+  {d:"2026-02-15", en:"Maha Shivratri", hi:"महाशिवरात्रि", type:"major", tithi:"Phalguna Krishna Chaturdashi (Nishita Kaal)", about:"Bhagwan Shiv ki mahaan raat — raat bhar jagaran, belpatra aur jal se abhishek."},
+  {d:"2026-03-03", en:"Holika Dahan", hi:"होलिका दहन", type:"fest", tithi:"Phalguna Shukla Purnima (Pradosh kaal)", about:"Holi ki pehli shaam — burai par achhai ki jeet ka prateek agni pujan."},
+  {d:"2026-03-04", en:"Holi", hi:"होली", type:"major", tithi:"Chaitra Krishna Pratipada", about:"Rangon ka tyohar — gulal, pichkari, gujiya aur dhol ke saath vasant ka swagat."},
+  {d:"2026-03-19", en:"Chaitra Navratri begins · Gudi Padwa · Ugadi", hi:"चैत्र नवरात्रि प्रारंभ · गुड़ी पड़वा · उगादि", type:"major", tithi:"Chaitra Shukla Pratipada", about:"Hindu nav-varsh ki shuruaat — Maa Durga ke 9 din ke vrat, Maharashtra me Gudi Padwa, Andhra-Karnataka me Ugadi."},
+  {d:"2026-03-26", en:"Ram Navami", hi:"राम नवमी", type:"major", tithi:"Chaitra Shukla Navami", about:"Bhagwan Ram ka janmotsav — Chaitra Navratri ka antim din. Kuch Vaishnava calendar me 27 March bhi diya gaya hai."},
+  {d:"2026-04-02", en:"Hanuman Jayanti", hi:"हनुमान जयंती", type:"fest", tithi:"Chaitra Purnima", about:"Pawan-putra Hanuman ji ka janmotsav — shakti aur bhakti ka din."},
+  {d:"2026-04-19", en:"Akshaya Tritiya", hi:"अक्षय तृतीया", type:"major", tithi:"Vaishakha Shukla Tritiya", about:"Sabse shubh dino me ek — bina muhurat dekhe shubh kaam, sona kharidna aur daan ka din."},
+  {d:"2026-05-01", en:"Buddha Purnima", hi:"बुद्ध पूर्णिमा", type:"fest", tithi:"Vaishakha Purnima", about:"Bhagwan Buddha ka janm, gyaan aur nirvan — teeno ka din."},
+  {d:"2026-05-25", en:"Ganga Dussehra", hi:"गंगा दशहरा", type:"fest", tithi:"Jyeshtha Shukla Dashami", about:"Maa Ganga ke dharti par aane ka din — Ganga snan se 10 paapon ka naash mana jata hai."},
+  {d:"2026-06-25", en:"Nirjala Ekadashi", hi:"निर्जला एकादशी", type:"vrat", tithi:"Jyeshtha Shukla Ekadashi", about:"Saal ki sabse kathin Ekadashi — bina paani ke vrat; saari Ekadashiyon ke barabar phal mana gaya hai."},
+  {d:"2026-07-16", en:"Jagannath Rath Yatra", hi:"जगन्नाथ रथ यात्रा", type:"major", tithi:"Ashadha Shukla Dwitiya", about:"Puri me Bhagwan Jagannath, Balabhadra aur Subhadra ki vishal rath yatra."},
+  {d:"2026-07-25", en:"Devshayani Ekadashi", hi:"देवशयनी एकादशी", type:"vrat", tithi:"Ashadha Shukla Ekadashi", about:"Is din se Chaturmas shuru — Bhagwan Vishnu yog-nidra me jate hain, shubh kaam 4 mahine rukte hain."},
+  {d:"2026-07-29", en:"Guru Purnima", hi:"गुरु पूर्णिमा", type:"fest", tithi:"Ashadha Purnima", about:"Guru ka samman karne ka din — Maharshi Ved Vyas ki jayanti."},
+  {d:"2026-08-15", en:"Hariyali Teej", hi:"हरियाली तीज", type:"vrat", tithi:"Shravana Shukla Tritiya", about:"Sawan ka tyohar — hari saree, jhoole aur Maa Parvati ki puja."},
+  {d:"2026-08-17", en:"Nag Panchami", hi:"नाग पंचमी", type:"fest", tithi:"Shravana Shukla Panchami", about:"Naag devta ki puja — doodh aur prarthana se raksha aur varsha ki kamna."},
+  {d:"2026-08-26", en:"Onam (Thiruvonam)", hi:"ओणम", type:"fest", tithi:"Chingam mah, Thiruvonam nakshatra", about:"Kerala ka sabse bada tyohar — Raja Mahabali ka swagat, sadhya bhoj aur phoolon ki rangoli (pookalam)."},
+  {d:"2026-08-28", en:"Raksha Bandhan", hi:"रक्षा बंधन", type:"major", tithi:"Shravana Purnima", about:"Bhai-behen ke pavitra bandhan ka tyohar — behen rakhi bandhti hai, bhai raksha ka vachan deta hai."},
+  {d:"2026-08-31", en:"Kajari Teej", hi:"कजरी तीज", type:"vrat", tithi:"Bhadrapada Krishna Tritiya", about:"Mahilaon ka vrat — Maa Parvati ki katha aur pariwar ki khushhali ki kamna."},
+  {d:"2026-09-04", en:"Krishna Janmashtami", hi:"कृष्ण जन्माष्टमी", type:"major", tithi:"Bhadrapada Krishna Ashtami (Nishita Kaal)", about:"Bhagwan Krishna ka janmotsav — aadhi raat ki puja, dahi-handi aur jhankiyan."},
+  {d:"2026-09-14", en:"Ganesh Chaturthi · Hartalika Teej", hi:"गणेश चतुर्थी · हरतालिका तीज", type:"major", tithi:"Bhadrapada Shukla Chaturthi", about:"Vighnaharta Ganesh ji ghar aur pandalon me aate hain — 10 din ka utsav shuru. Saath me Hartalika Teej ka vrat bhi hai."},
+  {d:"2026-09-25", en:"Anant Chaturdashi · Ganesh Visarjan", hi:"अनंत चतुर्दशी · गणेश विसर्जन", type:"fest", tithi:"Bhadrapada Shukla Chaturdashi", about:"Ganesh utsav ka antim din — 'Ganpati Bappa Morya' ke saath visarjan."},
+  {d:"2026-09-26", en:"Pitru Paksha begins", hi:"पितृ पक्ष प्रारंभ", type:"vrat", tithi:"Ashwin Krishna Pratipada", about:"16 din pitron ke smaran ke — shraadh, tarpan aur daan ka samay (10 October Mahalaya tak)."},
+  {d:"2026-10-10", en:"Mahalaya · Sarva Pitru Amavasya", hi:"महालय · सर्व पितृ अमावस्या", type:"vrat", tithi:"Ashwin Amavasya", about:"Pitru Paksha ka antim din — kal se Maa Durga ka aagman aur Sharad Navratri ki taiyari."},
+  {d:"2026-10-11", en:"Sharad Navratri begins", hi:"शारद नवरात्रि प्रारंभ · घटस्थापना", type:"major", tithi:"Ashwin Shukla Pratipada", about:"Maa Durga ke 9 roopon ki 9 raaton ki puja shuru — ghatasthapana, vrat, garba aur dandiya ka samay."},
+  {d:"2026-10-17", en:"Durga Puja — Maha Saptami", hi:"महा सप्तमी", type:"fest", tithi:"Ashwin Shukla Saptami", about:"Bengal ki Durga Puja ka mukhya charan shuru — navpatrika puja."},
+  {d:"2026-10-19", en:"Durga Ashtami · Maha Navami", hi:"दुर्गा अष्टमी · महा नवमी", type:"major", tithi:"Ashwin Shukla Ashtami–Navami", about:"Navratri ke sabse shaktishali din — kanya pujan, havan aur Maa Siddhidatri ki puja. Is saal Ashtami aur Navami ek hi din pad rahi hain (New Delhi)."},
+  {d:"2026-10-20", en:"Dussehra (Vijayadashami)", hi:"दशहरा · विजयादशमी", type:"major", tithi:"Ashwin Shukla Dashami", about:"Burai par achhai ki jeet — Ram ki Ravan par vijay; Ravan dahan aur shastra puja."},
+  {d:"2026-10-25", en:"Sharad Purnima", hi:"शरद पूर्णिमा", type:"vrat", tithi:"Ashwin Purnima", about:"Saal ki sabse ujjwal chandni raat — chaand ki roshni me rakhi kheer khane ki parampara."},
+  {d:"2026-10-29", en:"Karwa Chauth", hi:"करवा चौथ", type:"vrat", tithi:"Kartik Krishna Chaturthi (chandrodaya)", about:"Pati ki lambi umar ke liye nirjala vrat — shaam ko katha, chaand dekh kar vrat khulta hai."},
+  {d:"2026-11-01", en:"Ahoi Ashtami", hi:"अहोई अष्टमी", type:"vrat", tithi:"Kartik Krishna Ashtami", about:"Maaein bachon ki lambi umar aur khushhali ke liye vrat rakhti hain."},
+  {d:"2026-11-06", en:"Dhanteras", hi:"धनतेरस", type:"major", tithi:"Kartik Krishna Trayodashi (Pradosh kaal)", about:"Diwali ka pehla din — Dhanvantari aur Maa Lakshmi ki puja, bartan-sona kharidna shubh mana jata hai."},
+  {d:"2026-11-08", en:"Diwali · Lakshmi Puja · Narak Chaturdashi", hi:"दीपावली · लक्ष्मी पूजा · छोटी दिवाली", type:"major", tithi:"Kartik Amavasya (Pradosh kaal)", about:"Roshni ka sabse bada tyohar — diye, Lakshmi-Ganesh puja aur mithaas. Is saal Chhoti Diwali bhi isi din hai (New Delhi panchang)."},
+  {d:"2026-11-10", en:"Govardhan Puja", hi:"गोवर्धन पूजा", type:"fest", tithi:"Kartik Shukla Pratipada", about:"Krishna ne Govardhan parvat uthaya tha — annakoot aur govardhan parikrama ka din."},
+  {d:"2026-11-11", en:"Bhai Dooj", hi:"भाई दूज", type:"fest", tithi:"Kartik Shukla Dwitiya", about:"Diwali ka antim din — behen bhai ke maathe par tilak lagati hai."},
+  {d:"2026-11-15", en:"Chhath Puja", hi:"छठ पूजा", type:"major", tithi:"Kartik Shukla Shashthi", about:"Surya dev aur Chhathi Maiya ki kathin puja — doobte aur ugte suraj ko arghya (Bihar, Purvi UP)."},
+  {d:"2026-11-20", en:"Dev Uthani Ekadashi", hi:"देवउठनी एकादशी", type:"vrat", tithi:"Kartik Shukla Ekadashi", about:"Chaturmas ka ant — Bhagwan Vishnu jagte hain, shubh kaam aur shadiyan phir shuru."},
+  {d:"2026-11-21", en:"Tulsi Vivah", hi:"तुलसी विवाह", type:"fest", tithi:"Kartik Shukla Dwadashi", about:"Tulsi ji ka Vivah Shaligram (Vishnu) se — shadiyon ke season ki shuruaat."},
+  {d:"2026-11-24", en:"Kartik Purnima · Dev Deepawali", hi:"कार्तिक पूर्णिमा · देव दीपावली", type:"vrat", tithi:"Kartik Purnima", about:"Ganga snan aur deep-daan ka din — Varanasi me ghaton par Dev Deepawali."},
+  {d:"2026-12-14", en:"Vivah Panchami", hi:"विवाह पंचमी", type:"fest", tithi:"Margashirsha Shukla Panchami", about:"Ram-Sita ke vivah ka din — Janakpur aur Ayodhya me vishesh utsav."},
+  {d:"2026-12-20", en:"Gita Jayanti · Mokshada Ekadashi", hi:"गीता जयंती · मोक्षदा एकादशी", type:"vrat", tithi:"Margashirsha Shukla Ekadashi", about:"Kurukshetra me Krishna ne Arjun ko Gita ka updesh diya tha — Gita paath ka din."},
+  {d:"2026-12-23", en:"Dattatreya Jayanti", hi:"दत्तात्रेय जयंती", type:"fest", tithi:"Margashirsha Purnima", about:"Brahma-Vishnu-Mahesh ke sanyukt avataar Dattatreya ji ki jayanti."},
+  /* ---- 2027 (Jan–Mar) ---- */
+  {d:"2027-01-03", en:"Saphala Ekadashi", hi:"सफला एकादशी", type:"vrat", tithi:"Paush Krishna Ekadashi", about:"Naye saal ki pehli Ekadashi — safalta ki kamna ke saath Vishnu puja."},
+  {d:"2027-01-14", en:"Lohri", hi:"लोहड़ी", type:"fest", tithi:"Makar Sankranti ki purva sandhya", about:"Punjab ka fasal tyohar — bonfire, revdi aur lok geet."},
+  {d:"2027-01-15", en:"Makar Sankranti · Pongal", hi:"मकर संक्रांति · पोंगल", type:"major", tithi:"Surya ka Makar rashi me pravesh", about:"Surya Uttarayan — til-gud, khichdi, patang; dakshin me Pongal. Is saal 14 ki jagah 15 January ko hai."},
+  {d:"2027-01-22", en:"Paush Purnima", hi:"पौष पूर्णिमा", type:"vrat", tithi:"Paush Shukla Purnima", about:"Magha snan ki shuruaat ka pavitra din."},
+  {d:"2027-02-06", en:"Mauni Amavasya", hi:"मौनी अमावस्या", type:"vrat", tithi:"Magha Amavasya", about:"Maun aur snan ka din — Prayagraj sangam par sabse badi bheed wale dino me ek."},
+  {d:"2027-02-11", en:"Vasant Panchami", hi:"वसंत पंचमी · सरस्वती पूजा", type:"fest", tithi:"Magha Shukla Panchami", about:"Maa Saraswati ka din — vidya aur basant ka swagat."},
+  {d:"2027-02-20", en:"Magha Purnima", hi:"माघ पूर्णिमा", type:"vrat", tithi:"Magha Shukla Purnima", about:"Magha snan ka antim din — daan-punya ka vishesh mahatva."},
+  {d:"2027-03-06", en:"Maha Shivratri", hi:"महाशिवरात्रि", type:"major", tithi:"Phalguna Krishna Chaturdashi (Nishita Kaal)", about:"Bhagwan Shiv ki mahaan raat — jagaran aur abhishek."},
+  {d:"2027-03-21", en:"Holika Dahan", hi:"होलिका दहन", type:"fest", tithi:"Phalguna Shukla Purnima (Pradosh kaal)", about:"Holi ki pehli shaam — agni pujan ke saath burai ka dahan."},
+  {d:"2027-03-22", en:"Holi", hi:"होली", type:"major", tithi:"Chaitra Krishna Pratipada", about:"Rangon ka tyohar — is saal Somvar ko hai, lamba weekend banta hai."}
+];
+
+/* 2027 ke bade tyohar (April ke baad) — spotlight + lookahead ke liye */
+var LOOKAHEAD_2027 = [
+  {en:"Chaitra Navratri begins", hi:"चैत्र नवरात्रि", d:"2027-04-07", note:"Ugadi · Gudi Padwa bhi isi din"},
+  {en:"Ram Navami", hi:"राम नवमी", d:"2027-04-15", note:""},
+  {en:"Hanuman Jayanti", hi:"हनुमान जयंती", d:"2027-04-20", note:""},
+  {en:"Akshaya Tritiya", hi:"अक्षय तृतीया", d:"2027-05-09", note:""},
+  {en:"Raksha Bandhan", hi:"रक्षा बंधन", d:"2027-08-17", note:""},
+  {en:"Krishna Janmashtami", hi:"कृष्ण जन्माष्टमी", d:"2027-08-25", note:""},
+  {en:"Ganesh Chaturthi", hi:"गणेश चतुर्थी", d:"2027-09-04", note:""},
+  {en:"Sharad Navratri begins", hi:"शारद नवरात्रि", d:"2027-09-30", note:"30 Sep – 9 Oct"},
+  {en:"Dussehra", hi:"दशहरा", d:"2027-10-09", note:""},
+  {en:"Karwa Chauth", hi:"करवा चौथ", d:"2027-10-18", note:""},
+  {en:"Dhanteras", hi:"धनतेरस", d:"2027-10-27", note:""},
+  {en:"Diwali · Lakshmi Puja", hi:"दीपावली", d:"2027-10-29", note:""},
+  {en:"Chhath Puja", hi:"छठ पूजा", d:"2027-11-04", note:""}
+];
+
+/* Spotlight: 7 bade tyohar — 2026 (calendar se) + 2027 */
+var SPOTLIGHT = [
+  {key:"diwali", en:"Diwali", hi:"दीपावली", d26:"2026-11-08", d27:"2027-10-29", icon:"diya",
+   line:"Roshni ka tyohar · Lakshmi Puja"},
+  {key:"holi", en:"Holi", hi:"होली", d26:"2026-03-04", d27:"2027-03-22", icon:"drop",
+   line:"Rangon ka tyohar · Holika Dahan 1 din pehle"},
+  {key:"rakhi", en:"Raksha Bandhan", hi:"रक्षा बंधन", d26:"2026-08-28", d27:"2027-08-17", icon:"rakhi",
+   line:"Bhai-behen ka bandhan · Shravana Purnima"},
+  {key:"navratri", en:"Sharad Navratri", hi:"शारद नवरात्रि", d26:"2026-10-11", d27:"2027-09-30", icon:"trishul",
+   line:"Maa Durga ki 9 raatein · 11–20 Oct 2026"},
+  {key:"janmashtami", en:"Janmashtami", hi:"जन्माष्टमी", d26:"2026-09-04", d27:"2027-08-25", icon:"feather",
+   line:"Krishna janmotsav · aadhi raat ki puja"},
+  {key:"ganesh", en:"Ganesh Chaturthi", hi:"गणेश चतुर्थी", d26:"2026-09-14", d27:"2027-09-04", icon:"modak",
+   line:"Bappa ka aagman · visarjan 25 Sep 2026"},
+  {key:"dussehra", en:"Dussehra", hi:"दशहरा", d26:"2026-10-20", d27:"2027-10-09", icon:"bow",
+   line:"Vijayadashami · achhai ki jeet"}
+];
+
+var MONTHS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+var MONTHS_HI = ["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"];
+var DAYS_HI = ["Ravivar","Somvar","Mangalvar","Budhvar","Guruvar","Shukravar","Shanivar"];
+var DAYS_EN = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var PAKSHA = {
+  "2026-0":"Paush · Magha","2026-1":"Magha · Phalguna","2026-2":"Phalguna · Chaitra","2026-3":"Chaitra · Vaishakha",
+  "2026-4":"Vaishakha · Jyeshtha","2026-5":"Jyeshtha · Ashadha","2026-6":"Ashadha · Shravana","2026-7":"Shravana · Bhadrapada",
+  "2026-8":"Bhadrapada · Ashwin","2026-9":"Ashwin · Kartik","2026-10":"Kartik · Margashirsha","2026-11":"Margashirsha · Paush",
+  "2027-0":"Paush · Magha","2027-1":"Magha · Phalguna","2027-2":"Phalguna · Chaitra"
+};
+
+function parseD(s){ var p=s.split("-"); return new Date(+p[0], +p[1]-1, +p[2]); }
+function fmtDate(dt){ return dt.getDate()+" "+MONTHS_EN[dt.getMonth()]+" "+dt.getFullYear(); }
+function fmtFull(s){ var dt=parseD(s); return DAYS_HI[dt.getDay()]+", "+fmtDate(dt)+" ("+DAYS_EN[dt.getDay()]+")"; }
+function todayStart(){ var t=new Date(); return new Date(t.getFullYear(), t.getMonth(), t.getDate()); }
+function daysDiff(s){ return Math.round((parseD(s)-todayStart())/86400000); }
+function festByDate(s){ for(var i=0;i<FESTIVALS.length;i++) if(FESTIVALS[i].d===s) return FESTIVALS[i]; return null; }
+
+var ICONS = {
+  diya:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c.8 2.2-1.6 3.2-1.6 5a1.6 1.6 0 0 0 3.2 0c0-.7-.3-1.2-.6-1.7 1.3.9 2.2 2.2 2.2 3.7a3.2 3.2 0 1 1-6.4 0C8.8 7 11.2 5.6 12 3z" fill="currentColor"/><path d="M3 15h18c-.6 3.2-2.8 6-9 6s-8.4-2.8-9-6z" fill="currentColor" opacity=".75"/></svg>',
+  drop:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3s6 6.6 6 11a6 6 0 1 1-12 0c0-4.4 6-11 6-11z" fill="currentColor"/></svg>',
+  rakhi:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="10" r="5" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="10" r="1.6" fill="currentColor"/><path d="M8 14 5 21M16 14l3 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  trishul:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21V9M12 9V3M5 4c0 4 3 6 7 6s7-2 7-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  feather:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 4c-5 0-11 4.5-12.5 12.5L4 21l4.5-2.5C16.5 15 19 9 19 4z" fill="currentColor" opacity=".8"/><circle cx="14.5" cy="9.5" r="2.2" fill="var(--surface)"/></svg>',
+  modak:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c2.5 3.4 6 7.3 6 11a6 6 0 1 1-12 0c0-3.7 3.5-7.6 6-11z" fill="currentColor" opacity=".85"/><path d="M9.5 21h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  bow:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3c6 3 6 15 0 18M6 3v18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M6 12h13M16 8.5 20 12l-4 3.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+};
+
+/* ---------- Next festival ---------- */
+(function(){
+  var all = FESTIVALS.concat(LOOKAHEAD_2027.map(function(x){return {d:x.d,en:x.en,hi:x.hi};}));
+  all.sort(function(a,b){ return a.d<b.d?-1:1; });
+  var next=null;
+  for(var i=0;i<all.length;i++){ if(daysDiff(all[i].d)>=0){ next=all[i]; break; } }
+  if(!next) next=all[0];
+  var dd = daysDiff(next.d);
+  document.getElementById("nextName").textContent = next.en+" · "+next.hi;
+  document.getElementById("nextDate").textContent = fmtFull(next.d);
+  document.getElementById("nextDays").textContent = dd===0 ? "आज" : dd;
+  document.getElementById("nextDaysLabel").textContent = dd===0 ? "aaj hai!" : (dd===1 ? "din baki (kal hai)" : "din baki");
+})();
+
+/* ---------- Spotlight ---------- */
+(function(){
+  var grid=document.getElementById("spotGrid");
+  SPOTLIGHT.forEach(function(s){
+    var f=festByDate(s.d26);
+    var dd=daysDiff(s.d26), badge;
+    if(dd>0) badge=dd+" din baki (2026)";
+    else if(dd===0) badge="Aaj hai!";
+    else { var dd27=daysDiff(s.d27); badge = dd27>=0 ? "2026 ho gaya · 2027 me "+dd27+" din baki" : ""; }
+    var b=document.createElement("button");
+    b.className="spot"; b.type="button";
+    b.setAttribute("aria-label", s.en+" ki detail dekho");
+    b.innerHTML='<div class="ic">'+ICONS[s.icon]+'</div>'+
+      '<h3>'+s.en+' <span class="hi">'+s.hi+'</span></h3>'+
+      '<div style="font-size:14px;color:var(--ink2)">'+s.line+'</div>'+
+      '<div class="d26">'+fmtFull(s.d26)+'</div>'+
+      '<div class="d27">2027: '+fmtFull(s.d27)+'</div>'+
+      (badge?'<span class="badge">'+badge+'</span>':'');
+    b.addEventListener("click",function(){ if(f) openSheet(f); });
+    grid.appendChild(b);
+  });
+})();
+
+/* ---------- Lookahead table ---------- */
+(function(){
+  var tb=document.getElementById("lookBody");
+  LOOKAHEAD_2027.forEach(function(x){
+    var dt=parseD(x.d);
+    var tr=document.createElement("tr");
+    tr.innerHTML='<td><b>'+x.en+'</b> <span style="color:var(--ink2)">'+x.hi+'</span>'+(x.note?' <span style="color:var(--ink2);font-size:13.5px">· '+x.note+'</span>':'')+'</td>'+
+      '<td class="d">'+dt.getDate()+" "+MONTHS_EN[dt.getMonth()]+" "+dt.getFullYear()+'</td><td>'+DAYS_HI[dt.getDay()]+'</td>';
+    tb.appendChild(tr);
+  });
+})();
+
+/* ---------- Months render ---------- */
+var MONTH_KEYS=[];
+(function(){ for(var y=2026;y<=2027;y++){ for(var m=0;m<12;m++){ if(y===2027&&m>2) break; MONTH_KEYS.push({y:y,m:m}); } } })();
+
+function festsInMonth(y,m){
+  return FESTIVALS.filter(function(f){ var dt=parseD(f.d); return dt.getFullYear()===y&&dt.getMonth()===m; });
+}
+
+var monthsEl=document.getElementById("months");
+var jumpSel=document.getElementById("monthJump");
+MONTH_KEYS.forEach(function(k,idx){
+  var id="month-"+k.y+"-"+k.m;
+  var fests=festsInMonth(k.y,k.m);
+  var sec=document.createElement("section");
+  sec.className="month"; sec.id=id; sec.dataset.y=k.y; sec.dataset.m=k.m;
+  var first=new Date(k.y,k.m,1);
+  var startOffset=(first.getDay()+6)%7; /* Monday first */
+  var daysIn=new Date(k.y,k.m+1,0).getDate();
+  var byDay={};
+  fests.forEach(function(f){ byDay[parseD(f.d).getDate()]=f; });
+  var today=todayStart();
+  var calHtml='<div class="cal"><div class="dow"><div>MON</div><div>TUE</div><div>WED</div><div>THU</div><div>FRI</div><div>SAT</div><div class="sun">SUN</div></div><div class="grid">';
+  for(var i=0;i<startOffset;i++) calHtml+='<div class="cell empty"></div>';
+  for(var dnum=1;dnum<=daysIn;dnum++){
+    var dt=new Date(k.y,k.m,dnum);
+    var f=byDay[dnum];
+    var cls="cell"+(dt.getDay()===0?" sun":"")+(f?" has-fest":"")+((dt.getTime()===today.getTime())?" today":"");
+    calHtml+='<div class="'+cls+'"><span class="dnum">'+dnum+'</span>';
+    if(f) calHtml+='<button type="button" class="fdot'+(f.type==="major"?" major":"")+'" data-date="'+f.d+'">'+f.en.split("·")[0].trim()+'</button>';
+    calHtml+='</div>';
+  }
+  calHtml+='</div></div>';
+  var listHtml='<ul class="month-list">';
+  fests.forEach(function(f){
+    var dt=parseD(f.d);
+    listHtml+='<li><button type="button" class="frow month-list" style="display:flex;gap:12px;align-items:flex-start;width:100%;background:transparent;border:0;padding:0;text-align:left" data-date="'+f.d+'">'+
+      '<span class="datebox"><b>'+dt.getDate()+'</b><span>'+DAYS_EN[dt.getDay()].slice(0,3).toUpperCase()+'</span></span>'+
+      '<span class="frow-main"><span class="fname2">'+f.en+' <span class="hi">'+f.hi+'</span></span><br>'+
+      '<span class="fmeta">'+DAYS_HI[dt.getDay()]+' · '+f.tithi+'</span></span>'+
+      (f.type==="major"?'<span class="tag">BADA TYOHAR</span>':(f.type==="vrat"?'<span class="tag vrat">VRAT</span>':'<span class="tag vrat">TYOHAR</span>'))+
+      '</button></li>';
+  });
+  listHtml+='</ul>';
+  sec.innerHTML='<div class="month-head"><h3 class="display">'+MONTHS_EN[k.m]+" "+k.y+' <span style="font-size:17px;color:var(--saffron-deep)">'+MONTHS_HI[k.m]+" "+k.y+'</span></h3>'+
+    '<span class="paksha">'+(PAKSHA[k.y+"-"+k.m]||"")+'</span><span class="mcount">'+fests.length+' tyohar</span></div>'+calHtml+listHtml;
+  monthsEl.appendChild(sec);
+  var opt=document.createElement("option");
+  opt.value=id; opt.textContent=MONTHS_EN[k.m]+" "+k.y;
+  jumpSel.appendChild(opt);
+});
+jumpSel.addEventListener("change",function(){
+  var el=document.getElementById(jumpSel.value);
+  if(el) el.scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+/* ---------- Detail sheet ---------- */
+var sheet=document.getElementById("sheet"), scrim=document.getElementById("scrim"), currentFest=null;
+function openSheet(f){
+  currentFest=f;
+  document.getElementById("sheetName").textContent=f.en;
+  document.getElementById("sheetHi").textContent=f.hi;
+  var dd=daysDiff(f.d);
+  var rel = dd>0 ? " · "+dd+" din baki" : (dd===0 ? " · Aaj hai!" : " · ho gaya ("+Math.abs(dd)+" din pehle)");
+  document.getElementById("sheetWhen").textContent=fmtFull(f.d)+rel;
+  document.getElementById("sheetTithi").textContent="Tithi / aadhar: "+f.tithi+" · New Delhi panchang";
+  document.getElementById("sheetAbout").textContent=f.about;
+  sheet.hidden=false;
+  requestAnimationFrame(function(){ sheet.classList.add("open"); scrim.classList.add("open"); });
+  document.getElementById("sheetClose").focus();
+}
+function closeSheet(){
+  sheet.classList.remove("open"); scrim.classList.remove("open");
+  setTimeout(function(){ sheet.hidden=true; },260);
+}
+document.getElementById("sheetClose").addEventListener("click",closeSheet);
+document.getElementById("sheetClose2").addEventListener("click",closeSheet);
+scrim.addEventListener("click",closeSheet);
+document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&!sheet.hidden) closeSheet(); });
+document.addEventListener("click",function(e){
+  var t=e.target.closest?e.target.closest("[data-date]"):null;
+  if(t){ var f=festByDate(t.getAttribute("data-date")); if(f) openSheet(f); }
+});
+
+/* ---------- ICS download ---------- */
+function icsEscape(s){ return s.replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n"); }
+function icsDate(s){ return s.replace(/-/g,""); }
+function nextDayStr(s){ var dt=parseD(s); dt.setDate(dt.getDate()+1);
+  function p(n){ return (n<10?"0":"")+n; } return dt.getFullYear()+p(dt.getMonth()+1)+p(dt.getDate()); }
+function makeIcs(list,title){
+  var out=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Good Morning Kids//Hindu Festival Calendar//EN","X-WR-CALNAME:"+icsEscape(title)];
+  list.forEach(function(f,i){
+    out.push("BEGIN:VEVENT","UID:hfc-"+f.d+"-"+i+"@goodmorningkids","DTSTAMP:20261125T000000Z",
+      "DTSTART;VALUE=DATE:"+icsDate(f.d),"DTEND;VALUE=DATE:"+nextDayStr(f.d),
+      "SUMMARY:"+icsEscape(f.en+" ("+f.hi+")"),
+      "DESCRIPTION:"+icsEscape((f.tithi?("Tithi: "+f.tithi+". "):"")+(f.about||"")+" Dates per Drik Panchang (New Delhi) — har saal verify karein."),
+      "END:VEVENT");
+  });
+  out.push("END:VCALENDAR");
+  return out.join("\r\n");
+}
+function downloadIcs(content,filename){
+  var blob=new Blob([content],{type:"text/calendar;charset=utf-8"});
+  var url=URL.createObjectURL(blob);
+  var a=document.createElement("a"); a.href=url; a.download=filename;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(url); },2000);
+}
+document.getElementById("dlAll").addEventListener("click",function(){
+  var all=FESTIVALS.concat(LOOKAHEAD_2027.map(function(x){return {d:x.d,en:x.en,hi:x.hi,tithi:"",about:"2027 ka bada tyohar — date Drik Panchang (New Delhi) se, har saal verify karein."};}));
+  downloadIcs(makeIcs(all,"Hindu Festival Calendar 2026-27"),"hindu-festivals-2026-27.ics");
+});
+document.getElementById("sheetIcs").addEventListener("click",function(){
+  if(currentFest) downloadIcs(makeIcs([currentFest],"Hindu Festival"),"festival-"+currentFest.d+".ics");
+});
+
+/* ---------- Search + filter ---------- */
+var activeFilter="all", searchQ="";
+function applyFilters(){
+  var visibleTotal=0;
+  document.querySelectorAll(".month").forEach(function(sec){
+    var anyVisible=false;
+    sec.querySelectorAll("[data-date]").forEach(function(el){
+      var f=festByDate(el.getAttribute("data-date")); if(!f) return;
+      var okF = activeFilter==="all" || (activeFilter==="major"&&f.type==="major") || (activeFilter==="vrat"&&f.type==="vrat");
+      var hay=(f.en+" "+f.hi+" "+f.tithi).toLowerCase();
+      var okQ = !searchQ || hay.indexOf(searchQ)>-1;
+      var show=okF&&okQ;
+      var host = el.closest("li") || el;
+      host.style.display = show?"":"none";
+      if(el.classList.contains("fdot")){ el.style.display=show?"":"none"; var cell=el.closest(".cell"); if(cell) cell.classList.toggle("has-fest",show); }
+      if(show && el.classList.contains("frow")){ anyVisible=true; visibleTotal++; }
+    });
+    sec.style.display=anyVisible?"":"none";
+  });
+  document.getElementById("countLine").textContent = (searchQ||activeFilter!=="all")
+    ? visibleTotal+" tyohar mile — filter/search ke hisaab se." : "Kul "+FESTIVALS.length+" tyohar · January 2026 – March 2027 (2027 ke bade tyohar neeche table me bhi hain).";
+  document.getElementById("noResults").classList.toggle("show",visibleTotal===0);
+}
+document.querySelectorAll(".chip-btn").forEach(function(b){
+  b.addEventListener("click",function(){
+    document.querySelectorAll(".chip-btn").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+    b.setAttribute("aria-pressed","true"); activeFilter=b.getAttribute("data-filter"); applyFilters();
+  });
+});
+document.getElementById("searchInput").addEventListener("input",function(e){ searchQ=e.target.value.trim().toLowerCase(); applyFilters(); });
+
+/* ---------- View toggle ---------- */
+var vCal=document.getElementById("viewCal"), vList=document.getElementById("viewList");
+function setView(list){
+  document.body.classList.toggle("view-list",list);
+  document.body.classList.toggle("view-cal",!list);
+  vCal.setAttribute("aria-pressed",String(!list)); vList.setAttribute("aria-pressed",String(list));
+}
+vCal.addEventListener("click",function(){ setView(false); });
+vList.addEventListener("click",function(){ setView(true); });
+setView(false);
+applyFilters();
+</script>
+<!-- Gmail signup — Good Morning Kids email list (email-link verified) -->
+<section id="gmk-email-signup" style="max-width:640px;margin:28px auto 0;padding:20px 16px;text-align:center;border-top:2px dashed #f0c040;">
+<h3 style="margin:0 0 6px;font-size:18px;">Apna Gmail daalo — verify karo, naye free tools aur updates ki khabar pao</h3>
+<p style="margin:0 0 12px;color:#666;font-size:14px;">Hum aapke Gmail par ek verification link bhejenge. Link par click karte hi aapka email save ho jayega. Koi spam nahi.</p>
+<form id="gmkEmailForm" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+<input id="gmkEmailInput" type="email" required placeholder="aapka@gmail.com" style="flex:1;min-width:220px;max-width:320px;padding:10px 12px;font-size:15px;border:1px solid #ccc;border-radius:8px;" />
+<button type="submit" style="padding:10px 18px;font-size:15px;background:#f59e0b;color:#fff;border:none;border-radius:8px;cursor:pointer;">Verification Link Bhejo</button>
+</form>
+<p id="gmkEmailMsg" style="margin:10px 0 0;font-size:14px;min-height:20px;"></p>
+</section>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+(function(){
+var TOOL_NAME = "hindu-festival-calendar";
+var TOOL_URL = "https://abcd842323-spec.github.io/hindu-festival-calendar/";
+var form = document.getElementById("gmkEmailForm");
+var input = document.getElementById("gmkEmailInput");
+var msg = document.getElementById("gmkEmailMsg");
+var fbDb = null;
+function show(color, text){ msg.style.color = color; msg.textContent = text; }
+function initFb(){
+if (typeof firebase === "undefined") return false;
+if (!firebase.apps || !firebase.apps.length) {
+firebase.initializeApp({apiKey:"AIzaSyBwPT-AfPvxH3AbEJ8IMPDVFwieZfvv-yg",authDomain:"good-morning-kids-17b08.firebaseapp.com",projectId:"good-morning-kids-17b08",storageBucket:"good-morning-kids-17b08.firebasestorage.app",messagingSenderId:"805083378699",appId:"1:805083378699:web:a904d43f2cd2933aedc30e"});
+}
+fbDb = firebase.firestore();
+return true;
+}
+function handleEmailLink(){
+if (typeof firebase === "undefined") return;
+if (!firebase.auth().isSignInWithEmailLink(window.location.href)) return;
+var email = window.localStorage.getItem("gmkEmailForSignIn");
+if (!email) {
+email = window.prompt("Verification ke liye apna Gmail dobara daalo:");
+if (!email) return;
+}
+if (!initFb()) { show("#c00", "Verify nahi ho paya — internet check karke dobara try karo."); return; }
+firebase.auth().signInWithEmailLink(email, window.location.href).then(function(){
+window.localStorage.removeItem("gmkEmailForSignIn");
+return fbDb.collection("toolEmails").add({email: email.trim().toLowerCase(), tool: TOOL_NAME, verified: true, createdAt: firebase.firestore.FieldValue.serverTimestamp()});
+}).then(function(){
+show("green", "Gmail verify ho gaya, dhanyavaad! \u2713");
+if (form) form.querySelector("button").disabled = true;
+}).catch(function(){
+show("#c00", "Verification link kaam nahi kar raha — naya link mangne ke liye dobara Gmail daalo.");
+});
+}
+form.addEventListener("submit", function(e){
+e.preventDefault();
+var email = input.value.trim().toLowerCase();
+if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { show("#c00", "Sahi Gmail daalo — jaise aapka@gmail.com"); return; }
+show("#666", "Verification link bhej rahe hain…");
+if (!initFb()) { show("#c00", "Abhi link nahi bhej paye — internet check karke dobara try karo."); return; }
+var actionCodeSettings = { url: TOOL_URL, handleCodeInApp: true };
+firebase.auth().sendSignInLinkToEmail(email, actionCodeSettings).then(function(){
+window.localStorage.setItem("gmkEmailForSignIn", email);
+show("green", "Verification link bhej diya! Apne Gmail me link kholo aur verify karo — tabhi aapka email save hoga.");
+form.querySelector("button").disabled = true;
+}).catch(function(){
+show("#c00", "Link nahi bhej paye — dobara try karo.");
+});
+});
+if (document.readyState === "loading") {
+document.addEventListener("DOMContentLoaded", handleEmailLink);
+} else {
+handleEmailLink();
+}
+})();
+</script>
+
+
+<div style="text-align:center;padding:18px 12px 28px;color:#666;font-size:14px;">By Mahesh Kumar</div>
+
+<!-- Adsterra ads (GitHub Pages site 6231775) -->
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/f2aab14137246b166ffab0c2f48eb225"></script>
+<div id="container-f2aab14137246b166ffab0c2f48eb225"></div>
+<script data-cfasync="false" src="https://bauval.org/14/b26c99f8ab4002c619dc2e982f8e61aa"></script>
+</body>
+</html>
